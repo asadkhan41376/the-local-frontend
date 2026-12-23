@@ -5,6 +5,7 @@ import { PiShoppingCartSimple } from "react-icons/pi";
 import { SlHeart } from "react-icons/sl";
 import GotoBack from "./gotoBack";
 import Link from "next/link";
+import Image from "next/image";
 
 
 
@@ -20,7 +21,7 @@ const HeaderLayout = () => {
       </div>
 
       <div className='col-span-8'>
-       <Link href="/" className="font-bold text-lg md:text-2xl   font-body">TheLocal</Link>
+       <Link href="/" className="font-bold text-lg md:text-2xl   font-body"><Image src="/logo/logo-light.png" alt="TheLocal Logo" width={100} height={100} property=""/></Link>
       </div>
 
        <div className='col-span-2  w-full  flex items-center justify-end gap-3 '>

@@ -1,22 +1,44 @@
 import type { Metadata } from "next";
-import { Inter, Bodoni_Moda, Geist } from "next/font/google";
+import {Syne } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import WebLayout from "@/layout";
 import { cn } from "@/lib/utils";
 import GoogleProviders from "@/provider/googleProviders";
 
-const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
 
-const bodoni = Bodoni_Moda({
+const syne = Syne({
   subsets: ["latin"],
-  variable: "--font-bodoni",
-  weight: ["400", "500", "600", "700"],
-});
+  variable: "--font-syne",
+   weight: ["400", "500", "600", "700"],
+    display: "swap",
+
+
+})
+
+
+const  satoshi  = localFont({
+
+src: [
+
+  {
+    path:"./Fonts/Satoshi-Medium.woff2",
+    weight: "500",
+    style: "medium",
+  } ,
+   {
+    path:"./Fonts/Satoshi-Regular.woff2",
+    weight: "400",
+    style: "normal",
+  } ,
+  
+],
+variable: "--font-satoshi",
+display: "swap",
+
+})
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -34,10 +56,10 @@ export default function RootLayout({
       className={cn(
         "h-full",
         "antialiased",
-        bodoni.variable,
-        inter.variable,
+        syne.variable,
+        satoshi.variable,
         "font-sans",
-        geist.variable,
+      
       )}
     >
       <body className="min-h-full flex flex-col">

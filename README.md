@@ -13,6 +13,21 @@ The Local is a multi-vendor marketplace platform designed to connect local offli
 - TypeScript
 - Tailwind CSS
 
+## Typography
+
+Local uses two font families to maintain a clean, modern, and minimal visual identity.
+
+| Font Family | Weight | Usage |
+|---|---|---|
+| Syne | 500 | Logo |
+| Syne | 500–700 | Headings |
+| Satoshi | 300–400 | Body text and paragraphs |
+| Satoshi | 500 | Buttons and CTAs |
+
+**Font Resources:**
+- [Syne – Google Fonts](https://fonts.google.com/specimen/Syne)
+- [Satoshi – Fontshare](https://www.fontshare.com/fonts/satoshi)
+
 ## Project Structure
 
 ```text
