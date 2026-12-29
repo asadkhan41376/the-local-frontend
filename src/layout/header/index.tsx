@@ -21,7 +21,7 @@ const HeaderLayout = () => {
       </div>
 
       <div className='col-span-8'>
-       <Link href="/" className="font-bold text-lg md:text-2xl   font-body"><Image src="/logo/logo-light.png" alt="TheLocal Logo" width={100} height={100} property=""/></Link>
+       <Link href="/" className="font-bold text-lg md:text-2xl   font-body"><Image src="/logo/logo-light.png" alt="TheLocal Logo" width={80} height={100} property="" style={{width:"auto", height:"auto"}}/></Link>
       </div>
 
        <div className='col-span-2  w-full  flex items-center justify-end gap-3 '>
